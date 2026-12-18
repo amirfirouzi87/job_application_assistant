@@ -1,0 +1,27 @@
+{
+  "job_id": "JOB-03",
+  "title": "Senior Cloud & DevOps Platform Engineer",
+  "company": "EuroScale Infra GmbH",
+  "location": "Remote (EU)",
+  "required_skills": [
+    "Kubernetes",
+    "Terraform",
+    "AWS",
+    "Go",
+    "Helm",
+    "Prometheus",
+    "Linux"
+  ],
+  "preferred_skills": [
+    "Docker",
+    "Python",
+    "Istio",
+    "SOC 2"
+  ],
+  "responsibilities": [
+    "Architect multi-region Kubernetes clusters using Terraform and Helm.",
+    "Maintain 99.99% uptime SLAs and implement Prometheus/Grafana observability.",
+    "Author internal platform controllers in Go."
+  ],
+  "description": "Seeking a senior infrastructure engineer with 6+ years of hands-on production Kubernetes, AWS networking, and Infrastructure-as-Code experience."
+}

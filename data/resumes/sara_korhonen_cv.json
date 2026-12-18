@@ -1,0 +1,61 @@
+{
+  "candidate_id": "sara_korhonen",
+  "personal_info": {
+    "full_name": "Sara Korhonen",
+    "email": "sara.korhonen@example.fi",
+    "phone": "+358 50 987 6543",
+    "location": "Tampere, Finland",
+    "linkedin": "https://linkedin.com/in/sara-korhonen-data",
+    "github": "https://github.com/sarakorhonen"
+  },
+  "summary": "Data Analyst with 3 years of SQL, Python, and BI dashboard experience transitioning into AI engineering and LLM evaluation.",
+  "education": [
+    {
+      "degree": "BSc in Information Processing Science",
+      "institution": "University of Oulu",
+      "period": "2019 - 2022",
+      "details": "Focus on data analytics and databases."
+    }
+  ],
+  "skills": [
+    "Python",
+    "SQL",
+    "PostgreSQL",
+    "pandas",
+    "Power BI",
+    "Git",
+    "scikit-learn",
+    "Data Visualization",
+    "A/B Testing"
+  ],
+  "experience": [
+    {
+      "role": "Data Analyst",
+      "company": "NordicRetail Analytics",
+      "location": "Tampere, Finland",
+      "period": "Jun 2022 - Present",
+      "bullets": [
+        "Designed SQL and pandas ETL pipelines processing 250,000 weekly e-commerce transactions.",
+        "Built executive Power BI dashboards tracking churn and cohort retention across 4 Nordic markets.",
+        "Led A/B test evaluations that reduced checkout drop-off by 6%."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Support Ticket Evaluator",
+      "period": "2025",
+      "bullets": [
+        "Created a Python evaluation harness scoring LLM classification accuracy on 500 labeled support rows."
+      ]
+    }
+  ],
+  "certifications": [
+    "Microsoft Certified: Power BI Data Analyst Associate"
+  ],
+  "languages": [
+    "Finnish (Native)",
+    "English (Fluent)",
+    "Swedish (Intermediate)"
+  ]
+}

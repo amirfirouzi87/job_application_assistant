@@ -1,0 +1,26 @@
+{
+  "job_id": "JOB-02",
+  "title": "Python Backend Developer",
+  "company": "Kallio Cloud Services",
+  "location": "Helsinki / Remote Finland",
+  "required_skills": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "Docker",
+    "REST APIs",
+    "Git"
+  ],
+  "preferred_skills": [
+    "pytest",
+    "Linux",
+    "Redis",
+    "CI/CD"
+  ],
+  "responsibilities": [
+    "Develop and maintain scalable FastAPI microservices backed by PostgreSQL.",
+    "Improve automated unit and integration test coverage across core APIs.",
+    "Package services cleanly using Docker for staging and production deployments."
+  ],
+  "description": "Join our core platform team building high-reliability B2B APIs in Python. We value clean code, strong SQL fundamentals, and measurable testing practices."
+}

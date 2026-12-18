@@ -1,0 +1,26 @@
+{
+  "job_id": "JOB-01",
+  "title": "Junior AI Engineer (Agentic Systems & LLM Apps)",
+  "company": "ArcticMind AI Oy",
+  "location": "Oulu, Finland (Hybrid)",
+  "required_skills": [
+    "Python",
+    "REST APIs",
+    "PyTorch",
+    "Git",
+    "Prompt Engineering",
+    "pytest"
+  ],
+  "preferred_skills": [
+    "FastAPI",
+    "Docker",
+    "PostgreSQL",
+    "LangGraph"
+  ],
+  "responsibilities": [
+    "Build and evaluate LLM-backed Python backend services and structured tool-calling workflows.",
+    "Write automated tests and evaluation harnesses to verify output grounding and reliability.",
+    "Collaborate with researchers to deploy containerized AI prototypes."
+  ],
+  "description": "ArcticMind AI builds reliable enterprise AI workflows in Oulu. Ideal for MSc students or early-career engineers with strong Python fundamentals, testing discipline, and applied ML or RAG project experience."
+}

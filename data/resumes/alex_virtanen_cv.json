@@ -1,0 +1,77 @@
+{
+  "candidate_id": "alex_virtanen",
+  "personal_info": {
+    "full_name": "Alex Virtanen",
+    "email": "alex.virtanen@example.fi",
+    "phone": "+358 40 123 4567",
+    "location": "Oulu, Finland",
+    "linkedin": "https://linkedin.com/in/alex-virtanen-oulu",
+    "github": "https://github.com/alex-virtanen-dev"
+  },
+  "summary": "Computer Science MSc student at the University of Oulu specializing in Python backend services, applied machine learning, and REST APIs.",
+  "education": [
+    {
+      "degree": "MSc in Computer Science and Engineering",
+      "institution": "University of Oulu",
+      "period": "2024 - Present",
+      "details": "Coursework in AI Engineering, Distributed Systems, and Deep Learning."
+    },
+    {
+      "degree": "BSc in Computer Science",
+      "institution": "University of Oulu",
+      "period": "2021 - 2024",
+      "details": "Thesis on automated log anomaly detection using scikit-learn."
+    }
+  ],
+  "skills": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "PyTorch",
+    "scikit-learn",
+    "REST APIs",
+    "pytest",
+    "Linux",
+    "Prompt Engineering"
+  ],
+  "experience": [
+    {
+      "role": "Junior Software Developer (Part-time)",
+      "company": "PohjaTech Solutions Oy",
+      "location": "Oulu, Finland",
+      "period": "May 2024 - Present",
+      "bullets": [
+        "Helped maintain Python scripts and FastAPI endpoints serving 1,200 daily internal requests.",
+        "Wrote PostgreSQL queries and added pytest unit tests that raised API module test coverage from 48% to 79%.",
+        "Containerized two data-ingestion microservices with Docker for local staging runs."
+      ]
+    },
+    {
+      "role": "Research Assistant",
+      "company": "University of Oulu, ITEE",
+      "location": "Oulu, Finland",
+      "period": "Sep 2023 - Apr 2024",
+      "bullets": [
+        "Built a PyTorch text-classification baseline on 18,000 Finnish technical support tickets.",
+        "Cleaned and versioned training datasets in Python and documented evaluation metrics in Markdown."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "CampusRAG Assistant",
+      "period": "2025",
+      "bullets": [
+        "Developed a local Python RAG prototype indexing 120 university PDFs with citation checks and structured JSON outputs.",
+        "Implemented automated evaluation scripts comparing retrieval precision across chunk sizes."
+      ]
+    }
+  ],
+  "certifications": [],
+  "languages": [
+    "Finnish (Native)",
+    "English (Fluent)"
+  ]
+}
